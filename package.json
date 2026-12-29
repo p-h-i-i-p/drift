@@ -8,9 +8,9 @@
   "author": "Filip Gugoski (https://github.com/p-h-i-i-p)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/p-h-i-i-p/drift-.git"
+    "url": "git+https://github.com/p-h-i-i-p/drift.git"
   },
-  "homepage": "https://p-h-i-i-p.github.io/drift-/",
+  "homepage": "https://p-h-i-i-p.github.io/drift/",
   "engines": {
     "node": ">=22"
   },

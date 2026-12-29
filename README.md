@@ -3,9 +3,9 @@
 **Drop one invented language on a made-up continent, press play, and watch 3,000 years of sound change split it into a dozen, with every word traceable back to its root.**
 
 <!-- Placeholder: swap docs/demo.gif for your own recording, and check the live link once the site is up. -->
-[![Drift playing through 3,000 years](docs/demo.gif)](https://p-h-i-i-p.github.io/drift-/)
+[![Drift playing through 3,000 years](docs/demo.gif)](https://p-h-i-i-p.github.io/drift/)
 
-**Live demo:** https://p-h-i-i-p.github.io/drift-/
+**Live demo:** https://p-h-i-i-p.github.io/drift/
 
 Pick a meaning, drag through time, and tap a village to hear its word and see how it got there. There is also a chronicle of each world and a puzzle about rebuilding lost words. Plain JavaScript modules, no dependencies, no bundler.
 
@@ -30,8 +30,8 @@ It is a simplification: there is no grammar, no writing and no irregular change.
 You need Node 22 or newer. There is nothing to install.
 
 ```sh
-git clone https://github.com/p-h-i-i-p/drift-.git
-cd drift-
+git clone https://github.com/p-h-i-i-p/drift.git
+cd drift
 npm run dev      # http://localhost:5173
 ```
 
