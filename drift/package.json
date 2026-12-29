@@ -1,0 +1,23 @@
+{
+  "name": "drift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A living atlas of invented languages: one tongue, 3,000 years, every etymology exact.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Filip Gugoski (https://github.com/p-h-i-i-p)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/p-h-i-i-p/drift.git"
+  },
+  "homepage": "https://p-h-i-i-p.github.io/drift/",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs .",
+    "test": "node --test \"test/*.test.mjs\"",
+    "build": "node scripts/build.mjs",
+    "preview": "npm run build && node scripts/serve.mjs dist"
+  }
+}
